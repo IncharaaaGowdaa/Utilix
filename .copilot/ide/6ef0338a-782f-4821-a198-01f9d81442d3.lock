@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-8ef27880-586e-468f-b588-d4f0cfd8c99b.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce 1a87e487-fb73-4cb9-baee-6dc5bd843475"
+  },
+  "pid": 45392,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1780321465802,
+  "workspaceFolders": [
+    "c:\\Users\\incha\\utilix-frontend"
+  ],
+  "isTrusted": true
+}

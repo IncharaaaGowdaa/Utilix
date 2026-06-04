@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-660ac92b-a94e-483f-906f-6852e548973a.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce ed7aa7e6-6d69-4582-9020-254c51ab45cf"
+  },
+  "pid": 38764,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1780321469668,
+  "workspaceFolders": [
+    "d:\\JOB KIT - Corporate\\Taskflow\\worqflo"
+  ],
+  "isTrusted": true
+}
